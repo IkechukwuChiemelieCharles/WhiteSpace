@@ -1,0 +1,372 @@
+@import "tailwindcss";
+* {
+  /* outline: 1px solid red; */
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+:root {
+  --DarkBlue: #043873;
+  --LightBlue: #4f9cf9;
+  --White: #ffffff;
+  --Black: #212529;
+  --Gold: #ffe492;
+}
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  /* border: 1px solid red; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  overflow-x: hidden;
+}
+
+.container {
+  /* border: 5px solid green; */
+  width: 100%;
+  height: auto;
+  max-width: 148rem;
+}
+
+.innerContainer {
+  width: 100%;
+  gap: 4rem;
+  /* border: 5px solid yellow; */
+}
+
+header {
+  width: 100%;
+}
+
+nav {
+  background-color: var(--DarkBlue);
+  height: 5.6rem;
+  width: 100%;
+  /* padding: 1.6rem; */
+  /* border: 10px solid green !important; */
+}
+
+.innerNav {
+  width: 90%;
+  height: 100%;
+  max-width: 148rem;
+}
+
+.logoCont {
+  width: 13.4rem;
+  height: 2.4rem;
+}
+.logoCont img {
+  width: 100%;
+  height: 100%;
+}
+
+.harmCont {
+  width: 4.2rem;
+  height: 2.4rem;
+}
+.harmCont img {
+  width: 100%;
+  height: 100%;
+}
+
+menu {
+  background-color: var(--DarkBlue);
+  height: auto;
+  width: 100%;
+  background-image: url(../public/IMG/Element.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* border: 1px solid red; */
+  border: 1px solid green !important;
+  padding: 8rem 1.6rem;
+}
+.innerMenu {
+  gap: 10rem;
+  /* height: 60%; */
+  border: 1px solid red !important;
+}
+
+.leftContent {
+  width: 90%;
+  text-align: center;
+  gap: 6rem;
+}
+.leftContent div {
+  gap: 2.4rem;
+}
+.leftContent h1 {
+  color: var(--White);
+}
+h1 {
+  /* width: 90%; */
+  font-size: 3.6rem;
+  font-weight: 600;
+  line-height: 4.4rem;
+  text-align: center;
+}
+.leftContent p {
+  /* width: 90%; */
+  font-size: 1.8rem;
+  /* font-weight: 100; */
+  color: var(--White);
+  line-height: 3rem;
+}
+button {
+  background-color: var(--LightBlue);
+  width: 23.2rem;
+  height: 7rem;
+  gap: 1rem;
+  font-size: 1.8rem;
+  color: var(--White);
+  line-height: 3rem;
+  border-radius: 0.8rem;
+}
+button img {
+  width: 1rem;
+  height: 1rem;
+}
+
+.rightContent {
+  width: 90%;
+  /* height: 19.1rem; */
+  border: 1px solid red;
+  max-width: 82.4rem;
+  max-height: 54.9rem;
+}
+.rightContent img {
+  width: 100%;
+  height: 100%;
+  border: 1px solid blue;
+}
+
+.section1 {
+  /* height: 158.674rem; */
+  gap: 10rem;
+  width: 100%;
+  background-image: url(../public/IMG/Spiral.png);
+  background-repeat: no-repeat;
+  background-position: top left;
+  /* background-size: 16.875rem 20.954rem; */
+}
+
+.innerSec {
+  gap: 10rem;
+  width: 90%;
+}
+
+.top {
+  gap: 6rem;
+}
+
+.top h1 {
+  color: var(--Black);
+  background-image: url(../public/IMG/Gold\ 1.svg);
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: 22.885rem 2.601rem;
+  padding: 1rem 0;
+}
+
+.top p {
+  color: var(--Black);
+  font-size: 1.8rem;
+  text-align: center;
+  line-height: 3rem;
+}
+.bottom {
+  gap: 6rem;
+}
+
+.content {
+  gap: 6rem;
+}
+.content div {
+  gap: 2.4rem;
+}
+
+.content p {
+  color: var(--Black);
+  font-size: 1.8rem;
+  text-align: center;
+  line-height: 3rem;
+}
+
+/* /////// */
+
+.top2 {
+  gap: 6rem;
+  height: 81rem;
+}
+
+.top2 h1 {
+  color: var(--White);
+  background-image: url(../public/IMG/Gold\ 1.svg);
+  background-repeat: no-repeat;
+  background-position: bottom right;
+  background-size: 13.7rem 2.601rem;
+  padding: 1rem 0;
+}
+
+.top2 p {
+  color: var(--White) !important;
+  font-size: 1.8rem;
+  text-align: center;
+  line-height: 3rem;
+}
+.bottom2 {
+  gap: 6rem;
+}
+
+.content2 {
+  gap: 6rem;
+}
+.content2 div {
+  gap: 2.4rem;
+}
+
+.content2 p {
+  color: var(--Black);
+  font-size: 1.8rem;
+  text-align: center;
+  line-height: 3rem;
+}
+
+.section2 {
+  /* height: 158.674rem; */
+  gap: 10rem;
+  width: 100%;
+  background-color: var(--DarkBlue);
+}
+.carousel {
+  gap: 8.5rem;
+}
+.innerCarousel {
+  gap: 3.2rem;
+  border: 1px solid var(--Gold);
+}
+
+.carouselCont {
+  height: 64.2rem;
+  gap: 2.5rem;
+  width: 90%;
+  border-radius: 1rem;
+  width: 90%;
+  padding: 2rem;
+}
+
+.innerCarousel h3 {
+  font-size: 2.4rem;
+  color: var(--White);
+  line-height: 3.6rem;
+}
+.innerCarousel h2 {
+  font-size: 3.6rem;
+  /* color: var(--White); */
+  line-height: 3.6rem;
+  font-weight: 700;
+}
+.innerCarousel p {
+  font-size: 1.6rem;
+  /* color: var(--White); */
+  line-height: 2rem;
+}
+.innerCarousel ul {
+  gap: 2.8rem;
+}
+.innerCarousel li {
+  font-size: 1.6rem;
+  /* color: var(--White); */
+  line-height: 2rem;
+  gap: 1.9rem;
+}
+
+.innerCarousel button {
+  background-color: var(--LightBlue);
+  width: 17.6rem;
+  height: 6.2rem;
+  gap: 1rem;
+  font-size: 1.8rem;
+  color: var(--White);
+  line-height: 3rem;
+  border-radius: 0.8rem;
+}
+
+.second {
+  background-color: var(--DarkBlue);
+}
+
+.second {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--White);
+  height: 64.2rem;
+  gap: 2.5rem;
+  width: 90%;
+  border-radius: 1rem;
+  width: 90%;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.first,
+.third {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid var(--Gold);
+  color: var(--Black);
+  height: 64.2rem;
+  gap: 2.5rem;
+  width: 90%;
+  border-radius: 1rem;
+  width: 90%;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.toggle {
+  /* border: 1px solid green; */
+  gap: 1.2rem;
+}
+.toggle span {
+  width: 1.2rem;
+  height: 1.2rem;
+  background-color: var(--LightBlue);
+  border-radius: 100%;
+}
+
+.hide {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  menu {
+    border: 10px solid green !important;
+    
+      background-color: var(--DarkBlue);
+      height: auto;
+      width: 100%;
+      background-image: url(../public/IMG/Element768.png) ;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      /* border: 1px solid red; */
+      border: 1px solid green !important;
+      padding: 8rem 1.6rem;
+    
+  }
+}
